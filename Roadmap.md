@@ -1,15 +1,4 @@
-
-
-
-
-
-This
-
-
-
-
-
-
+This page contains general planned features and the overall purpose of this project. More to be added as the scope gradually creeps upwards.
 
 1. Create a series of scripts that create and load small lookup tables and codes that remain relatively static
 > The government uses a variety of GIS marking identifiers for identifying geographic features.
@@ -30,7 +19,7 @@ This
 > This will be a pretty simple thing to do as I've done this many times in my professional career. However some considerations will be how the data is being retrieved, hence the model needs to be finished first before the access functions are created. I'll be using the standard model of create stored procedures and the using a set of ado.net  utilizing classes to access them and populate lists of data objects.
 
 6. Create a series of data organization scripts that will create linking tables that specify foreign relationships between various data elements allowing quicker retrieval of subsets of point and shape data and other descriptive elements without having to search ad hoc, thereby limiting data crunching to pulling the intersecting co-occurring point data back, instead of just searching for every element every time.
-This is going to include everything from linking elements against each other by their ordinary organization, state, locale, etc, but also charting out what specific shapes intersect with each other in advance and creating many to many links on their, as well as the raster tiles that will be alotted.
+> This is going to include everything from linking elements against each other by their ordinary organization, state, locale, etc, but also charting out what specific shapes intersect with each other in advance and creating many to many links on their, as well as the raster tiles that will be alotted.
 
 7. Integrate data about food stores and snap accepting facilities.
 > The usda puts out decent information regarding food stores and snap accepting stores. Locating a free list of retailers and restaurants has not been so easy. Google gathers this info because EVERYONE wants found on google, there may be address data in the department of state for each individual state. With a little tinkering these addresses could be converted into rooftop geocoded ones. There is some question however as to what data this will provide. I don't really need to know the locations of corporate offices for McDonalds or Walmart, I need to know where the stores are located, everything from malls to restaurants and general retailers.  The other issue may be that in the case of franchises a not very helpful name will pop up, like "Bob and Martha's LLC", which tells me absolutely nothing !
@@ -45,8 +34,8 @@ This is going to include everything from linking elements against each other by 
 > Some of the data uncle sam offers for download is annoying to get to. So I have devised a few browser automation tools that will stay within his good graces and not spam his sites so that you dont have to sit and click for fucking hours, but don't go over the download limit and get banned. The climate data is most especially annoying to get at, and even more annoying to parse. Cloud cover on average and rain storms, temperatures etc being kind of important data if someone is wandering around outside !
 
 11. Create a series of coordinate transformations
-I have to decide whether I want to use conus alber's natively in the project, there are real advantages to this. However then if someone wants to visually reference the points the standard sexagesimal ( I always heard segagesimal but ok)  [WGS 84 / EPSG 4326](https://en.wikipedia.org/wiki/Geographic_coordinate_system).  The upside of conus albers nad83 is that the coordinates are based off actual distance from reference points, whereas sexagesimal needs special calculations to determine distance between given the way the earth is actually shaped.
-I'm leaning heavily towards conus albers, but then I need to add additional logic and include additional data files.  There is some difference between how different agencies store coordinate data. The species data from the USGS, infuriatingly, was my first exposure to conus albers, and since my parser works perfectly, I found myself wondering 'MAN WTF !' when I was receiving huge numbers well outside the range of standard coordinates.  The [Projection Library (proj)](https://proj.org/) is included in [GDAL](https://gdal.org/), so the functions are already there even if they are annoying to access, for converting between one coordinate system and another.
+I have to decide whether I want to use [Conus Alber NAD83](https://epsg.io/5070)  natively in the project, there are real advantages to this. However then if someone wants to visually reference the points the standard sexagesimal ( I always heard segagesimal but ok)  [WGS 84 / EPSG 4326](https://en.wikipedia.org/wiki/Geographic_coordinate_system).  The upside of conus albers nad83 is that the coordinates are based off actual distance from reference points, whereas sexagesimal needs special calculations to determine distance between given the way the earth is actually shaped.
+I'm leaning heavily towards NAD83, but then I need to add additional logic and include additional data files.  There is some difference between how different agencies store coordinate data. The species data from the USGS, infuriatingly, was my first exposure to conus albers, and since my parser works perfectly, I found myself wondering 'MAN WTF !' when I was receiving huge numbers well outside the range of standard coordinates.  The [Projection Library (proj)](https://proj.org/) is included in [GDAL](https://gdal.org/), so the functions are already there even if they are annoying to access, for converting between one coordinate system and another.
 
 
 
