@@ -27,6 +27,11 @@
 
 [EPA Pollution and UV Index Data](https://www.epa.gov/sunsafety/uv-index-1)
 
+[MRLC's Baseland Data Source Providing Information About the A*hole of God that is the western US](https://www.mrlc.gov/data?f%5B0%5D=category%3ARangeland%20%E2%80%93%20Basemap)
+
+[MRLC's Grassland and Shrub Cover Information](https://www.mrlc.gov/data?f%5B0%5D=category%3Aland%20cover)
+
+This page was already produced some years ago. For some reason useful projects don't seem to be surviving wherein 20 years of crap phones and smart watches are.
 
 
 
